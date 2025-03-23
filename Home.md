@@ -18,9 +18,18 @@ To get started with the project, follow these steps:
    ```bash
    pip install -r requirements.txt
 
-## 3.Run the Pipeline:
-  
+3. **Run the Pipeline**:
+  ```bash
   python app.py
+
+* This will:
+
+* * Fetch articles from RSS feeds.
+
+* * Preprocess and categorize the articles.
+
+* * Generate personalized newsletters for each user.
+
 
 # API Reference
 
@@ -53,4 +62,18 @@ Generates a detailed summary of the given text using the `google/flan-t5-large` 
 Generates personalized newsletter content for a user.
 
 
+## User Guide
+This guide will walk you through how to use the AI-Powered Personalized Newsletter Generator.
+
+Setting Up User Profiles
+User profiles are defined in data/user_profiles.json. Each user has a set of interests that determine the type of articles they receive.
+
+Example User Profile
+ ```bash
+{
+    "Alex Parker": ["Tech", "AI", "Cybersecurity"],
+    "Priya Sharma": ["Finance", "Startups", "Cryptocurrency"]
+}
+
+To add or modify user profiles, edit the data/user_profiles.json file.
 
