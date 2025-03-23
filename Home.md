@@ -38,12 +38,12 @@ This guide will walk you through how to use the AI-Powered Personalized Newslett
 Setting Up User Profiles
 User profiles are defined in data/user_profiles.json. Each user has a set of interests that determine the type of articles they receive.
 
-Example User Profile
+Example User Profile:
  ```bash
   {
       "Alex Parker": ["Tech", "AI", "Cybersecurity"],
       "Priya Sharma": ["Finance", "Startups", "Cryptocurrency"]
-  } ```
+  } 
 
 To add or modify user profiles, edit the data/user_profiles.json file.
 
