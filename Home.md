@@ -54,10 +54,12 @@ The generated newsletters are saved in the newsletters/ folder. Each newsletter 
 You can customize the RSS feeds by editing the RSS_FEEDS dictionary in scripts/fetch_articles.py. Add or remove feeds based on your preferences.
 
  ```bash
+
 RSS_FEEDS = {
     "Tech": ["https://techcrunch.com/feed/", "https://www.wired.com/feed/rss"],
     "Finance": ["https://www.bloomberg.com/feed/", "https://www.ft.com/rss"]
 }
+
 
 **Adding New Features**
 
