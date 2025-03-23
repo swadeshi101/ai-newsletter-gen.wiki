@@ -23,44 +23,13 @@ To get started with the project, follow these steps:
    ```bash
    python app.py
 
-*** This will:**
+**This will:**
 
 * Fetch articles from RSS feeds.
 
 * Preprocess and categorize the articles.
 
 * Generate personalized newsletters for each user.
-
-
-# API Reference
-
-This section documents the key functions and modules in the **AI-Powered Personalized Newsletter Generator**.
-
-## `fetch_articles.py`
-### `fetch_articles()`
-Fetches articles from RSS feeds and saves them to `data/articles.json`.
-
-## `preprocess_articles.py`
-### `clean_text(text)`
-Cleans and preprocesses the given text.
-
-### `preprocess_articles()`
-Preprocesses all articles and saves them to `data/articles.json`.
-
-## `categorize_articles.py`
-### `categorize_articles()`
-Categorizes articles using NLP and saves them to `data/articles.json`.
-
-## `personalize_newsletter.py`
-### `generate_newsletter()`
-Generates personalized newsletters for each user and saves them to the `newsletters/` folder.
-
-## `utils/llm_helper.py`
-### `generate_summary(text, max_length=200)`
-Generates a detailed summary of the given text using the `google/flan-t5-large` model.
-
-### `personalize_content(user, articles)`
-Generates personalized newsletter content for a user.
 
 
 ## User Guide
@@ -77,4 +46,24 @@ Example User Profile
 }
 
 To add or modify user profiles, edit the data/user_profiles.json file.
+
+**Viewing the Newsletters**
+The generated newsletters are saved in the newsletters/ folder. Each newsletter is a Markdown file named after the user (e.g., Alex_Parker.md).
+
+**Customizing RSS Feeds**
+You can customize the RSS feeds by editing the RSS_FEEDS dictionary in scripts/fetch_articles.py. Add or remove feeds based on your preferences.
+
+ ```bash
+RSS_FEEDS = {
+    "Tech": ["https://techcrunch.com/feed/", "https://www.wired.com/feed/rss"],
+    "Finance": ["https://www.bloomberg.com/feed/", "https://www.ft.com/rss"]
+}
+
+**Adding New Features**
+
+* Email Integration: Use an email API (e.g., SendGrid) to send newsletters via email.
+
+* Scheduling: Implement a scheduler (e.g., cron jobs) to send newsletters daily or weekly.
+
+* Advanced Personalization: Incorporate user feedback and behavior to refine personalization.
 
