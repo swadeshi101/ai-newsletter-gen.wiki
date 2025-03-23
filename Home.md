@@ -40,10 +40,10 @@ User profiles are defined in data/user_profiles.json. Each user has a set of int
 
 Example User Profile
  ```bash
-{
-    "Alex Parker": ["Tech", "AI", "Cybersecurity"],
-    "Priya Sharma": ["Finance", "Startups", "Cryptocurrency"]
-}
+  {
+      "Alex Parker": ["Tech", "AI", "Cybersecurity"],
+      "Priya Sharma": ["Finance", "Startups", "Cryptocurrency"]
+  }
 
 To add or modify user profiles, edit the data/user_profiles.json file.
 
@@ -51,14 +51,15 @@ To add or modify user profiles, edit the data/user_profiles.json file.
 The generated newsletters are saved in the newsletters/ folder. Each newsletter is a Markdown file named after the user (e.g., Alex_Parker.md).
 
 **Customizing RSS Feeds**
+
 You can customize the RSS feeds by editing the RSS_FEEDS dictionary in scripts/fetch_articles.py. Add or remove feeds based on your preferences.
 
  ```bash
 
-RSS_FEEDS = {
-    "Tech": ["https://techcrunch.com/feed/", "https://www.wired.com/feed/rss"],
-    "Finance": ["https://www.bloomberg.com/feed/", "https://www.ft.com/rss"]
-}
+  RSS_FEEDS = {
+      "Tech": ["https://techcrunch.com/feed/", "https://www.wired.com/feed/rss"],
+      "Finance": ["https://www.bloomberg.com/feed/", "https://www.ft.com/rss"]
+  }
 
 
 **Adding New Features**
