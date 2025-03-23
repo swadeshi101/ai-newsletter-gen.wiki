@@ -14,7 +14,7 @@ To get started with the project, follow these steps:
    ```bash
    git clone https://github.com/your-username/AI-Newsletter-Generator.git
 
-## 2.Install Dependencies:
+2. **Install Dependencies**:
    ```bash
    pip install -r requirements.txt
 
