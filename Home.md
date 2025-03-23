@@ -10,6 +10,7 @@ Welcome to the **AI-Powered Personalized Newsletter Generator** project! This pr
 
 ## Getting Started
 To get started with the project, follow these steps:
+
 1. **Clone the Repository**:
    ```bash
    git clone https://github.com/your-username/AI-Newsletter-Generator.git
@@ -19,16 +20,16 @@ To get started with the project, follow these steps:
    pip install -r requirements.txt
 
 3. **Run the Pipeline**:
-  ```bash
-  python app.py
+   ```bash
+   python app.py
 
-* This will:
+*** This will:**
 
-* * Fetch articles from RSS feeds.
+* Fetch articles from RSS feeds.
 
-* * Preprocess and categorize the articles.
+* Preprocess and categorize the articles.
 
-* * Generate personalized newsletters for each user.
+* Generate personalized newsletters for each user.
 
 
 # API Reference
